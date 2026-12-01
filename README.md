@@ -13,7 +13,7 @@
 
 </div>
 
-https://github.com/user-attachments/assets/35036f6f-d730-4951-bcf0-6d845967f662
+https://github.com/user-attachments/assets/75247073-f3ef-4765-8608-f9d3b7b96b8b
 
 ## 🔥 News
 
